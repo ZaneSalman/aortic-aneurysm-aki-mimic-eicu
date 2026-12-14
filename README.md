@@ -50,3 +50,7 @@ See the manuscript for the full citation. A Zenodo archive of a tagged release p
 ## Licence
 
 MIT (see `LICENSE`).
+
+## Post hoc cohort-definition checks (v1.1.0)
+
+`02_mimic_analysis/posthoc_cohort_definition_checks.ipynb` produces the cohort-definition checks reported in the manuscript. It is self-contained: it rebuilds the cohort from the MIMIC-IV tables, so the other notebooks do not need to run first. It was added after the primary results were known and was not re-implemented in a second program.
